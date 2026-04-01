@@ -1,0 +1,5 @@
+Địa chỉ hợp đồng (Contract Address): 
+0x9f9dc84E0FA4becA55480Dc497589033922717fC
+
+Link Rarible (testnet):
+https://testnet.rarible.com/collection/0x9f9dc84E0FA4becA55480Dc497589033922717fC
